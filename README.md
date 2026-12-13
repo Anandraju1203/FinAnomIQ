@@ -1,4 +1,5 @@
-# Financial Operations Audit Research Lab
+
+# FinAnomIQ
 
 A Python/Streamlit project connecting accounting controls to anomaly detection and a persistent investigation workflow. The research question is whether combining rules and an unsupervised model improves audit yield at a fixed reviewer budget.
 
@@ -13,7 +14,7 @@ python scripts/run_research.py
 
 ### Real public spending (USAspending.gov)
 
-Besides the labelled demo, Audit Desk can analyse **real U.S. federal contract payments** from
+Besides the labelled demo, FinAnomIQ can analyse **real U.S. federal contract payments** from
 [USAspending.gov](https://www.usaspending.gov), which is public-domain U.S. government data. You choose an agency and a
 fiscal year on the **Your data** page. The app samples about 1,200 contract actions, the 100 most recent from each
 month of that fiscal year, and caches them for 7 days in `data/cache/` (git-ignored).
@@ -28,7 +29,7 @@ accuracy. Instead it:
 - keeps money returned (de-obligations) visible but out of the review queue;
 - states throughout that a flag is a prompt for a closer look, **never evidence of wrongdoing** by a named recipient.
 
-### Audit Desk web app (preview)
+### FinAnomIQ web app (preview)
 
 A React web app with a FastAPI backend (`api/`) built on the same `src/` code.
 It has an overview, an inbox-style review queue that explains why each payment
