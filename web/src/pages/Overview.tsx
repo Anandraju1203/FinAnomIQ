@@ -59,12 +59,12 @@ export default function Overview() {
 
       <div className="grid cols-2 section">
         <Card title={data.public ? "Spend by buying office" : "Spend by department"}>
-          <div style={{ height: Math.max(240, data.by_department.length * 32) }}>
+          <div style={{ height: Math.max(240, data.by_department.length * (data.public ? 72 : 32)) }}>
             <ResponsiveContainer>
               <BarChart data={data.by_department} layout="vertical" margin={{ top: 0, right: 16, bottom: 0, left: 0 }}>
                 <CartesianGrid horizontal={false} />
                 <XAxis type="number" tickFormatter={(value) => usd(value, true)} tickLine={false} axisLine={false} />
-                <YAxis type="category" dataKey="department" width={128} tickLine={false} axisLine={false} />
+                <YAxis type="category" dataKey="department" width={data.public ? 210 : 128} tick={{ fontSize: 12 }} tickLine={false} axisLine={false} />
                 <Tooltip cursor={{ fill: "var(--surface-2)" }} content={({ active, payload }) => active && payload?.length ? (
                   <div className="tooltip"><strong>{String(payload[0].payload.department)}</strong><div>{usd(Number(payload[0].value))}</div></div>
                 ) : null} />

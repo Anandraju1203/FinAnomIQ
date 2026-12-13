@@ -20,14 +20,14 @@ export default function App() {
   return (
     <div className="layout">
       <nav className="rail" aria-label="Main">
-        <div className="rail-logo" title="Audit Desk"><Search size={20} aria-hidden /></div>
+        <div className="rail-logo" title="FinAnomIQ"><Search size={20} aria-hidden /></div>
         {LINKS.map(({ to, label: text, icon: Icon }) => (
           <NavLink key={to} to={to} end={to === "/"}><Icon size={20} aria-hidden />{text}</NavLink>
         ))}
       </nav>
       <div className="content">
         <div className="topline">
-          <h1>Audit Desk</h1>
+          <h1>FinAnomIQ</h1>
           <span className="tag" style={dataset === "demo" ? { background: "var(--warn-bg)", color: "var(--warn-ink)" } : undefined}>
             {label}
           </span>
